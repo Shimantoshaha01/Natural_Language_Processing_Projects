@@ -7,7 +7,7 @@
 
 A machine-learning pipeline that classifies news articles as **fake** or **real** using classical NLP techniques. The project compares four supervised classifiers on ~45,000 articles, and includes a critical analysis of why near-perfect accuracy should be treated with caution.
 
-> 📓 **Notebook:** [`fakenewsdetection-nlp.ipynb`](./fakenewsdetection-nlp.ipynb) &nbsp;|&nbsp; 🔗 **Kaggle:** `<(https://www.kaggle.com/code/dumbguy01/fakenewsdetection-nlp/edit)>`
+> 📓 **Notebook:** [`fakenewsdetection-nlp.ipynb`](./fakenewsdetection-nlp.ipynb) &nbsp;|&nbsp; 🔗 **Kaggle:** [Open in Kaggle](https://www.kaggle.com/code/dumbguy01/fakenewsdetection-nlp/edit)
 
 ---
 
@@ -132,8 +132,8 @@ These points are addressed in the [Roadmap](#-roadmap).
 ### Installation
 
 ```bash
-git clone https://github.com/Shimantoshaha01/Natural_Language_Processing_Projects>.git
-cd <Fake_news_Detection>
+git clone https://github.com/Shimantoshaha01/Natural_Language_Processing_Projects.git
+cd Natural_Language_Processing_Projects/Fake_News_Detection
 
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
@@ -240,18 +240,18 @@ Recommended as the project grows:
 
 ## 👤 Author
 
-**`<Shimanto Kumar Shaha>`**
+**Shimanto Kumar Shaha**
 CSE Undergraduate — interests in machine learning, computer vision, nlp and explainable AI
 
-- GitHub: (https://github.com/<Shimantoshaha01>)
-- LinkedIn: `https://www.linkedin.com/in/shimanto-kumar-502373290/`
-- Email: `shimantoshaha99@gmail.com`
+- GitHub: [Shimantoshaha01](https://github.com/Shimantoshaha01)
+- LinkedIn: [Shimanto Kumar Shaha](https://www.linkedin.com/in/shimanto-kumar-502373290/)
+- Email: [shimantoshaha99@gmail.com](mailto:shimantoshaha99@gmail.com)
 
 ---
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE). The dataset belongs to its original authors; please follow its license on Kaggle.
+Released under the [MIT License](https://opensource.org/licenses/MIT). The dataset belongs to its original authors; please follow its license on Kaggle.
 
 ---
 
